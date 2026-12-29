@@ -2,6 +2,8 @@ manifest:
   remotes:
     - name: cormoran
       url-base: https://github.com/cormoran
+    - name: zzeneg
+      url-base: https://github.com/zzeneg
     # 既存のリモートはそのまま維持
   projects:
     # ZMK: DYA Studio 用カスタム RPC サブシステム付き cormoran fork
@@ -16,6 +18,11 @@ manifest:
       remote: cormoran
       revision: main
       import: true
+
+    # Raw HID: レイヤーの変化を PC に知らせる (layer_report.c)
+    - name: zmk-raw-hid
+      remote: zzeneg
+      revision: main
 
     # DYA Studio モジュール（すべて cormoran リポジトリ）
     - name: zmk-module-ble-management

@@ -9,6 +9,13 @@ config ZMK_SPLIT
 config ZMK_SPLIT_ROLE_CENTRAL
     default y
 
+# Tell the PC about layer changes over Raw HID (layer_report.c)
+config ROBA_LAYER_REPORT
+    bool "Report layer changes to the PC over Raw HID"
+    default y
+    depends on RAW_HID
+    select ZMK_LOW_PRIORITY_WORK_QUEUE
+
 endif
 
 if SHIELD_ROBA_L
